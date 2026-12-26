@@ -13,7 +13,9 @@ You need 64-bit Windows 10 or 11. You do not need to be an administrator.
 
 ## Updates
 
-Harbor gets new versions from friends you are connected to, and checks the publisher's signature first. You do not have to come back here.
+Harbor updates by itself. It gets new versions from this page or from friends you are connected to, and checks the publisher's signature first. Click **Restart to update** when the button appears. You do not have to come back here.
+
+Harbor 0.15.0 and older get new versions from friends only. If no button appears, download `Harbor-Setup.exe` again and open it. Your account and messages stay.
 
 ## Remove Harbor
 
