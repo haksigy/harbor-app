@@ -4,7 +4,7 @@ Chat, calls and files with your friends, on Windows.
 
 ## Get Harbor
 
-1. Open the newest version under **Releases** and download `Harbor-Setup.exe`.
+1. **[Download Harbor](https://github.com/haksigy/harbor-app/releases/latest/download/Harbor-Setup.exe)**. This is always the newest version.
 2. Open the file. Windows may say "Windows protected your PC", because the publisher is not registered with Microsoft. If you got this link from a friend you trust, choose **More info**, then **Run anyway**.
 3. Create an account. It stays on your PC.
 4. Paste the invitation your friend sent you.
